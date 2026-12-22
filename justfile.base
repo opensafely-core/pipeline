@@ -7,7 +7,7 @@
 actionlint_version := "1.17.1@sha256:c0a63b3e5c974c2466ead39404b70e448176beaff8c5ec7af0b2e96191aea661"
 
 # renovate: datasource=docker depName=renovate/renovate versioning=docker
-renovate_version := "45.32.5@sha256:96a5f517a981449ae2096c5c773056b333909859c26de77a5231af22511254ec"
+renovate_version := "45.38.0@sha256:a1ea1f30a26c3d3ae6fdfcaa1698d715a7c6edb11a20da25f72b29ad39475979"
 
 
 ######## Reusable variables ########
