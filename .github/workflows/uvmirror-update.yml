@@ -13,7 +13,7 @@ on:
 
 jobs:
   check-uvmirror:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     outputs:
       changed: ${{ steps.check_for_changes.outputs.changed }}
     steps:
@@ -36,7 +36,7 @@ jobs:
   update_uvmirror:
     needs: check-uvmirror
     if: ${{ (github.actor != 'dependabot[bot]') && (needs.check-uvmirror.outputs.changed ) }}
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         id: generate-token
