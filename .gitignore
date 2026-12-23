@@ -4,3 +4,4 @@ __pycache__/
 htmlcov
 .venv/
 opensafely_pipeline.egg-info/
+justfile.renovate
