@@ -4,7 +4,6 @@ requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15'",
     "python_full_version < '3.15'",
-    "python_version < '0'",
 ]
 
 [[package]]
