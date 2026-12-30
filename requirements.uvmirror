@@ -17,7 +17,7 @@ iniconfig==2.3.1
     # via pytest
 librt==0.17.0 ; platform_python_implementation != 'PyPy'
     # via mypy
-mypy==2.4.1
+mypy==2.5.0
 mypy-extensions==1.2.0
     # via
     #   librt
@@ -39,7 +39,7 @@ ruamel-yaml==0.19.1
     # via opensafely-pipeline
 ruamel-yaml-clib==0.2.15
     # via opensafely-pipeline
-ruff==0.17.7
+ruff==0.17.8
 ruyaml==0.91.0
     # via opensafely-pipeline
 setuptools==84.2.1
