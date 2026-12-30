@@ -28,7 +28,7 @@ pathspec==1.1.1
     # via mypy
 pluggy==1.7.0
     # via pytest
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   devtools
     #   pytest
